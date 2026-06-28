@@ -14,8 +14,7 @@ const PORT=process.env.PORT || 5001;
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  res.send("Backend server is running with Docker1");
-  console.log("Backend server is running with Docker");
+  res.send("Backend server is running with Docker");
 });
 
 app.listen(PORT,()=>console.log(`Server running on port ${PORT}`));
